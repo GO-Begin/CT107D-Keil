@@ -54,6 +54,8 @@ void SEG_Process()
 	SEG_Show(i,SEG_Num[i]-'.',1);
 	else
 	SEG_Show(i,SEG_Num[i],0);
+	
+	DA_100x=500;
 }
 
 /*定时器1中断*/

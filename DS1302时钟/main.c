@@ -8,7 +8,6 @@
 unsigned char SEG_Num[]={'#',10,10,10,10,10,10,10,10};
 unsigned char i;
 unsigned char RTC_Set_Buf[3]={12,00,00};
-unsigned char Hour,Min,Sec;
 
 void main()
 {
