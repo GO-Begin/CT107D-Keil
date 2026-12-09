@@ -10,6 +10,7 @@
       <TargetName>Target 1</TargetName>
       <ToolsetNumber>0x0</ToolsetNumber>
       <ToolsetName>MCS-51</ToolsetName>
+      <uAC6>0</uAC6>
       <TargetOption>
         <TargetCommonOption>
           <Device>STC15F2K60S2</Device>
@@ -45,7 +46,7 @@
             <InvalidFlash>1</InvalidFlash>
           </TargetStatus>
           <OutputDirectory>.\Objects\</OutputDirectory>
-          <OutputName>定时器动态扫描数码管</OutputName>
+          <OutputName>Project</OutputName>
           <CreateExecutable>1</CreateExecutable>
           <CreateLib>0</CreateLib>
           <CreateHexFile>1</CreateHexFile>
@@ -369,24 +370,44 @@
               <FilePath>.\main.c</FilePath>
             </File>
             <File>
-              <FileName>Nixie.c</FileName>
-              <FileType>1</FileType>
-              <FilePath>.\Nixie.c</FilePath>
-            </File>
-            <File>
-              <FileName>Nixie.h</FileName>
-              <FileType>5</FileType>
-              <FilePath>.\Nixie.h</FilePath>
-            </File>
-            <File>
               <FileName>Init.c</FileName>
               <FileType>1</FileType>
               <FilePath>.\Init.c</FilePath>
             </File>
             <File>
+              <FileName>Init.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>.\Init.h</FilePath>
+            </File>
+            <File>
+              <FileName>SEG.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>.\SEG.c</FilePath>
+            </File>
+            <File>
+              <FileName>SEG.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>.\SEG.h</FilePath>
+            </File>
+            <File>
               <FileName>Timer1.c</FileName>
               <FileType>1</FileType>
               <FilePath>.\Timer1.c</FilePath>
+            </File>
+            <File>
+              <FileName>Timer1.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>.\Timer1.h</FilePath>
+            </File>
+            <File>
+              <FileName>MatrixKey.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>.\MatrixKey.c</FilePath>
+            </File>
+            <File>
+              <FileName>MatrixKey.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>.\MatrixKey.h</FilePath>
             </File>
           </Files>
         </Group>
